@@ -17,7 +17,7 @@ const serif = IBM_Plex_Serif({
 export const metadata = {
   title: "Muhammad Adeel | Customer Support & Administrative Professional",
   description:
-    "Muhammad Adeel is a customer support and administrative professional in the Wageningen area, open to in-office roles in reception, administration and customer service.",
+    "Muhammad Adeel is a customer support and administrative professional in all over the Netherland, open to in-office roles in reception, administration and customer service.",
 };
 
 export default function RootLayout({ children }) {
