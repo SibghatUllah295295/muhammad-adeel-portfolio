@@ -94,7 +94,7 @@ export default function Home() {
               <p className="lead">
                 I welcome guests, run the phones, and keep the day&rsquo;s schedule and records in
                 order. I&rsquo;m looking for an in-office position in reception, administration, or
-                customer service in the Wageningen area.
+                customer service all over the Netherland.
               </p>
               <div className="actions">
                 <a className="btn primary" href={WA_LINK} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
